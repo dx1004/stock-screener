@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "status": "incomplete",
-  "timestamp": "2026-12-12T11:38:37.843214",
+  "timestamp": "2026-12-19T00:58:21.350386",
   "error": null,
   "spy_analysis": {
     "ticker": "SPY",
@@ -9,14 +9,14 @@
     "phase_name": "Base Building",
     "trend": "Consolidating",
     "confidence": 60,
-    "sma_50": 748.92,
-    "sma_200": 733.24,
-    "slope_50": -0.1022,
-    "slope_200": 0.0295,
-    "current_price": 705.2899780273438,
+    "sma_50": 742.0,
+    "sma_200": 733.92,
+    "slope_50": -0.124,
+    "slope_200": 0.0269,
+    "current_price": 727.3900146484375,
     "reasons": [
       "Price in consolidation pattern",
-      "200 SMA flat (slope: 0.030%)"
+      "200 SMA flat (slope: 0.027%)"
     ]
   },
   "breadth": {
@@ -46,26 +46,166 @@
   "rejected_candidates": [],
   "sells": [
     {
-      "ticker": "BAC",
+      "ticker": "NKE",
+      "is_sell": true,
+      "score": 100,
+      "severity": "critical",
+      "phase": 4,
+      "breakdown_level": 36.11,
+      "reasons": [
+        "In Phase 4 (Downtrend)",
+        "Broke below 50 SMA by 12.1%",
+        "50 SMA declining (slope: -0.0175)",
+        "High volume breakdown: 3.0x",
+        "Weak RS rollover: -0.22",
+        "Failed breakout - closed back inside base"
+      ],
+      "details": {
+        "breakdown_level": 36.11,
+        "breakdown_score": 55,
+        "volume_ratio": 2.99,
+        "volume_score": 30,
+        "rs_slope": -0.219,
+        "rs_score": 5
+      }
+    },
+    {
+      "ticker": "BA",
+      "is_sell": true,
+      "score": 100,
+      "severity": "critical",
+      "phase": 4,
+      "breakdown_level": 171.58,
+      "reasons": [
+        "In Phase 4 (Downtrend)",
+        "Broke below 50 SMA by 8.9%",
+        "50 SMA declining (slope: -0.3473)",
+        "High volume breakdown: 1.7x",
+        "Weak RS rollover: -0.76",
+        "Failed breakout - closed back inside base"
+      ],
+      "details": {
+        "breakdown_level": 171.58,
+        "breakdown_score": 55,
+        "volume_ratio": 1.75,
+        "volume_score": 30,
+        "rs_slope": -0.758,
+        "rs_score": 5
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "is_sell": true,
+      "score": 95,
+      "severity": "critical",
+      "phase": 4,
+      "breakdown_level": 297.3,
+      "reasons": [
+        "In Phase 4 (Downtrend)",
+        "Below 50 SMA by 5.0%",
+        "50 SMA declining (slope: -0.4087)",
+        "High volume breakdown: 1.5x",
+        "Weak RS rollover: -0.35",
+        "Failed breakout - closed back inside base"
+      ],
+      "details": {
+        "breakdown_level": 297.3,
+        "breakdown_score": 50,
+        "volume_ratio": 1.51,
+        "volume_score": 30,
+        "rs_slope": -0.347,
+        "rs_score": 5
+      }
+    },
+    {
+      "ticker": "MS",
       "is_sell": true,
       "score": 90,
       "severity": "critical",
       "phase": 4,
-      "breakdown_level": 49.8,
+      "breakdown_level": 177.88,
       "reasons": [
         "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 9.0%",
-        "50 SMA declining (slope: -0.3909)",
-        "Elevated volume: 1.4x",
-        "Weak RS rollover: -0.40",
-        "Failed breakout - closed back inside base"
+        "Broke below 50 SMA by 5.4%",
+        "50 SMA declining (slope: -0.2936)",
+        "High volume breakdown: 1.8x",
+        "Weak RS rollover: -0.16"
       ],
       "details": {
-        "breakdown_level": 49.8,
+        "breakdown_level": 177.88,
         "breakdown_score": 55,
-        "volume_ratio": 1.37,
-        "volume_score": 20,
-        "rs_slope": -0.405,
+        "volume_ratio": 1.82,
+        "volume_score": 30,
+        "rs_slope": -0.161,
+        "rs_score": 5
+      }
+    },
+    {
+      "ticker": "CAT",
+      "is_sell": true,
+      "score": 90,
+      "severity": "critical",
+      "phase": 4,
+      "breakdown_level": 617.03,
+      "reasons": [
+        "In Phase 4 (Downtrend)",
+        "Broke below 50 SMA by 7.4%",
+        "50 SMA declining (slope: -0.7585)",
+        "High volume breakdown: 1.8x",
+        "Weak RS rollover: -0.20"
+      ],
+      "details": {
+        "breakdown_level": 617.03,
+        "breakdown_score": 55,
+        "volume_ratio": 1.75,
+        "volume_score": 30,
+        "rs_slope": -0.196,
+        "rs_score": 5
+      }
+    },
+    {
+      "ticker": "BAC",
+      "is_sell": true,
+      "score": 85,
+      "severity": "critical",
+      "phase": 4,
+      "breakdown_level": 48.97,
+      "reasons": [
+        "In Phase 4 (Downtrend)",
+        "Below 50 SMA by 4.9%",
+        "50 SMA declining (slope: -0.3477)",
+        "High volume breakdown: 1.9x",
+        "Weak RS rollover: -0.15"
+      ],
+      "details": {
+        "breakdown_level": 48.97,
+        "breakdown_score": 50,
+        "volume_ratio": 1.89,
+        "volume_score": 30,
+        "rs_slope": -0.15,
+        "rs_score": 5
+      }
+    },
+    {
+      "ticker": "GS",
+      "is_sell": true,
+      "score": 85,
+      "severity": "critical",
+      "phase": 4,
+      "breakdown_level": 857.17,
+      "reasons": [
+        "In Phase 4 (Downtrend)",
+        "Below 50 SMA by 4.0%",
+        "50 SMA declining (slope: -0.2479)",
+        "High volume breakdown: 1.6x",
+        "Weak RS rollover: -0.04"
+      ],
+      "details": {
+        "breakdown_level": 857.17,
+        "breakdown_score": 50,
+        "volume_ratio": 1.57,
+        "volume_score": 30,
+        "rs_slope": -0.037,
         "rs_score": 5
       }
     },
@@ -75,185 +215,44 @@
       "score": 80,
       "severity": "critical",
       "phase": 4,
-      "breakdown_level": 63.8,
+      "breakdown_level": 62.9,
       "reasons": [
         "In Phase 4 (Downtrend)",
-        "Below 50 SMA by 3.0%",
-        "50 SMA declining (slope: -0.4372)",
-        "High volume breakdown: 1.6x",
-        "RS still positive: 0.23"
+        "Below 50 SMA by 2.2%",
+        "50 SMA declining (slope: -0.3466)",
+        "High volume breakdown: 2.2x",
+        "RS still positive: 0.35"
       ],
       "details": {
-        "breakdown_level": 63.8,
+        "breakdown_level": 62.9,
         "breakdown_score": 50,
-        "volume_ratio": 1.64,
+        "volume_ratio": 2.15,
         "volume_score": 30,
-        "rs_slope": 0.226,
+        "rs_slope": 0.352,
         "rs_score": 0
-      }
-    },
-    {
-      "ticker": "GS",
-      "is_sell": true,
-      "score": 80,
-      "severity": "critical",
-      "phase": 4,
-      "breakdown_level": 866.26,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 8.5%",
-        "50 SMA declining (slope: -0.2968)",
-        "Moderate volume: 1.2x",
-        "Weak RS rollover: -0.03",
-        "Failed breakout - closed back inside base"
-      ],
-      "details": {
-        "breakdown_level": 866.26,
-        "breakdown_score": 55,
-        "volume_ratio": 1.16,
-        "volume_score": 10,
-        "rs_slope": -0.032,
-        "rs_score": 5
-      }
-    },
-    {
-      "ticker": "MS",
-      "is_sell": true,
-      "score": 80,
-      "severity": "critical",
-      "phase": 4,
-      "breakdown_level": 180.42,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 10.1%",
-        "50 SMA declining (slope: -0.3263)",
-        "Moderate volume: 1.2x",
-        "Weak RS rollover: -0.23",
-        "Failed breakout - closed back inside base"
-      ],
-      "details": {
-        "breakdown_level": 180.42,
-        "breakdown_score": 55,
-        "volume_ratio": 1.18,
-        "volume_score": 10,
-        "rs_slope": -0.228,
-        "rs_score": 5
-      }
-    },
-    {
-      "ticker": "NKE",
-      "is_sell": true,
-      "score": 75,
-      "severity": "high",
-      "phase": 4,
-      "breakdown_level": 36.15,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 5.5%",
-        "50 SMA declining (slope: -0.0398)",
-        "Low volume breakdown: 0.7x",
-        "Weak RS rollover: -0.03",
-        "Failed breakout - closed back inside base"
-      ],
-      "details": {
-        "breakdown_level": 36.15,
-        "breakdown_score": 55,
-        "volume_ratio": 0.69,
-        "volume_score": 5,
-        "rs_slope": -0.03,
-        "rs_score": 5
       }
     },
     {
       "ticker": "NVDA",
       "is_sell": true,
-      "score": 67,
-      "severity": "medium",
+      "score": 70,
+      "severity": "high",
       "phase": 4,
-      "breakdown_level": 184.58,
+      "breakdown_level": 173.92,
       "reasons": [
         "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 30.9%",
-        "50 SMA declining (slope: -0.7519)",
-        "Low volume breakdown: 0.7x",
-        "RS declining: -1.26"
+        "Broke below 50 SMA by 18.8%",
+        "50 SMA declining (slope: -0.9199)",
+        "Moderate volume: 1.1x",
+        "Weak RS rollover: -0.99"
       ],
       "details": {
-        "breakdown_level": 184.58,
+        "breakdown_level": 173.92,
         "breakdown_score": 55,
-        "volume_ratio": 0.74,
-        "volume_score": 5,
-        "rs_slope": -1.263,
-        "rs_score": 7
-      }
-    },
-    {
-      "ticker": "GOOGL",
-      "is_sell": true,
-      "score": 65,
-      "severity": "medium",
-      "phase": 4,
-      "breakdown_level": 304.86,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 11.8%",
-        "50 SMA declining (slope: -0.3836)",
-        "Moderate volume: 1.2x",
-        "RS still positive: 0.04"
-      ],
-      "details": {
-        "breakdown_level": 304.86,
-        "breakdown_score": 55,
-        "volume_ratio": 1.21,
+        "volume_ratio": 1.14,
         "volume_score": 10,
-        "rs_slope": 0.043,
-        "rs_score": 0
-      }
-    },
-    {
-      "ticker": "BA",
-      "is_sell": true,
-      "score": 65,
-      "severity": "medium",
-      "phase": 4,
-      "breakdown_level": 175.42,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 8.9%",
-        "50 SMA declining (slope: -0.3792)",
-        "Low volume breakdown: 1.0x",
-        "Weak RS rollover: -0.05"
-      ],
-      "details": {
-        "breakdown_level": 175.42,
-        "breakdown_score": 55,
-        "volume_ratio": 1.03,
-        "volume_score": 5,
-        "rs_slope": -0.048,
+        "rs_slope": -0.986,
         "rs_score": 5
-      }
-    },
-    {
-      "ticker": "CAT",
-      "is_sell": true,
-      "score": 60,
-      "severity": "medium",
-      "phase": 4,
-      "breakdown_level": 645.26,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 17.9%",
-        "50 SMA declining (slope: -0.7006)",
-        "Low volume breakdown: 1.0x",
-        "RS still positive: 0.20"
-      ],
-      "details": {
-        "breakdown_level": 645.26,
-        "breakdown_score": 55,
-        "volume_ratio": 1.03,
-        "volume_score": 5,
-        "rs_slope": 0.198,
-        "rs_score": 0
       }
     }
   ],
@@ -398,9 +397,9 @@
     "schema_version": "1.0",
     "policy_version": "2026-09-shadow-v1",
     "mode": "shadow",
-    "generated_at_utc": "2026-12-12T11:38:37.843972Z",
-    "as_of_session": "2026-12-11",
-    "valid_until_utc": "2026-12-13T23:38:37.843972Z",
+    "generated_at_utc": "2026-12-19T00:58:21.351051Z",
+    "as_of_session": "2026-12-18",
+    "valid_until_utc": "2026-12-20T12:58:21.351051Z",
     "policy": {
       "enabled": true,
       "mode": "shadow",
@@ -429,10 +428,10 @@
         "source_url": "https://www.federalreserve.gov/json/calendar.json",
         "source_format": "JSON",
         "primary_error_code": null,
-        "fetched_at_utc": "2026-12-12T11:38:37.843972Z",
+        "fetched_at_utc": "2026-12-19T00:58:21.351051Z",
         "source_updated_at": null,
         "etag": null,
-        "content_sha256": "1fb50d562b928abe577498a23eef6bbc53dc91ac97aa36cc227dbe7d398344de",
+        "content_sha256": "93e63e5a0573bf944a498443ec13133636b7b4ec6a1b1702cd7630b63290e51d",
         "coverage_start": "2017-02-01",
         "coverage_end": "2026-12-09",
         "coverage_verified": true,
@@ -444,7 +443,7 @@
         "source_url": "https://www.bls.gov/schedule/news_release/bls.ics",
         "source_format": null,
         "primary_error_code": "HTTP_ERROR",
-        "fetched_at_utc": "2026-12-12T11:38:37.843972Z",
+        "fetched_at_utc": "2026-12-19T00:58:21.351051Z",
         "source_updated_at": null,
         "etag": null,
         "content_sha256": null,
@@ -462,7 +461,7 @@
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
         "source_format": "ICS",
         "primary_error_code": null,
-        "fetched_at_utc": "2026-12-12T11:38:37.843972Z",
+        "fetched_at_utc": "2026-12-19T00:58:21.351051Z",
         "source_updated_at": null,
         "etag": null,
         "content_sha256": "532fef4dbe7fd1cf1d63b3597ed51f6e4f68186c34e62a9ace88e94849e32950",
@@ -487,7 +486,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 8,
+        "sessions_until": 3,
         "effective_session": "2026-12-23"
       },
       {
@@ -503,7 +502,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 31,
+        "sessions_until": 26,
         "effective_session": "2027-01-28"
       },
       {
@@ -519,7 +518,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 50,
+        "sessions_until": 45,
         "effective_session": "2027-02-25"
       },
       {
@@ -535,7 +534,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 73,
+        "sessions_until": 68,
         "effective_session": "2027-03-31"
       },
       {
@@ -551,7 +550,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 94,
+        "sessions_until": 89,
         "effective_session": "2027-04-29"
       },
       {
@@ -567,7 +566,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 114,
+        "sessions_until": 109,
         "effective_session": "2027-05-27"
       },
       {
@@ -583,7 +582,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 133,
+        "sessions_until": 128,
         "effective_session": "2027-06-25"
       },
       {
@@ -599,7 +598,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 156,
+        "sessions_until": 151,
         "effective_session": "2027-07-29"
       },
       {
@@ -615,7 +614,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 175,
+        "sessions_until": 170,
         "effective_session": "2027-08-25"
       },
       {
@@ -631,7 +630,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 200,
+        "sessions_until": 195,
         "effective_session": "2027-09-30"
       },
       {
@@ -647,7 +646,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 220,
+        "sessions_until": 215,
         "effective_session": "2027-10-28"
       },
       {
@@ -663,7 +662,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 239,
+        "sessions_until": 234,
         "effective_session": "2027-11-24"
       }
     ],
