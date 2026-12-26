@@ -1,257 +1,1107 @@
 {
   "schema_version": "1.0",
-  "status": "incomplete",
-  "timestamp": "2026-12-19T00:58:21.350386",
+  "status": "ok",
+  "timestamp": "2026-12-26T01:56:16.376732",
   "error": null,
   "spy_analysis": {
     "ticker": "SPY",
     "phase": 1,
     "phase_name": "Base Building",
     "trend": "Consolidating",
-    "confidence": 60,
-    "sma_50": 742.0,
-    "sma_200": 733.92,
-    "slope_50": -0.124,
-    "slope_200": 0.0269,
-    "current_price": 727.3900146484375,
+    "confidence": 70,
+    "sma_50": 736.45,
+    "sma_200": 732.85,
+    "slope_50": -0.1411,
+    "slope_200": 0.0265,
+    "current_price": 740.22998046875,
     "reasons": [
       "Price in consolidation pattern",
-      "200 SMA flat (slope: 0.027%)"
+      "200 SMA flat (slope: 0.026%)",
+      "Volume below average (0.5x)"
     ]
   },
   "breadth": {
     "total_stocks": 27,
-    "phase_1_count": 14,
-    "phase_2_count": 4,
+    "phase_1_count": 12,
+    "phase_2_count": 8,
     "phase_3_count": 0,
-    "phase_4_count": 9,
-    "phase_1_pct": 51.9,
-    "phase_2_pct": 14.8,
+    "phase_4_count": 7,
+    "phase_1_pct": 44.4,
+    "phase_2_pct": 29.6,
     "phase_3_pct": 0.0,
-    "phase_4_pct": 33.3,
-    "breadth_quality": "Weak"
+    "phase_4_pct": 25.9,
+    "breadth_quality": "Fair"
   },
   "signal_recommendation": {
-    "should_generate_buys": false,
+    "should_generate_buys": true,
     "should_generate_sells": true,
-    "regime": "RISK-OFF",
+    "regime": "TRANSITIONAL / Uncertain",
     "reasons": [
-      "Market breadth weak (14.8% in Phase 2, need 15.0%)"
+      "Market breadth adequate (29.6% in Phase 2)"
     ],
-    "phase_2_pct": 14.8,
+    "phase_2_pct": 29.6,
     "spy_phase": 1
   },
-  "buys": [],
-  "qualified_buys": [],
-  "rejected_candidates": [],
+  "buys": [
+    {
+      "ticker": "GE",
+      "is_buy": true,
+      "score": 87.9,
+      "phase": 2,
+      "minervini_template_score": 87,
+      "minervini_criteria_passed": 7,
+      "breakout_price": null,
+      "stop_loss": 324.11,
+      "risk_reward_ratio": 3.0,
+      "entry_quality": "Good",
+      "reasons": [
+        "Strong Stage 2: 10.9% above 50 SMA",
+        "SMAs rising strongly (50:0.158, 200:0.005)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.6% QoQ (-2.6% \u2192 7.7% \u2192 5.8%)",
+        "\ud83d\udfe1 EPS: +9% YoY",
+        "Inventory neutral (2.4% QoQ)",
+        "\u2713 Volume heavier on up days (4.6M vs 2.9M, ratio 1.61)",
+        "\u2713 Strong RS: 0.318 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.0:1 ($108.04 upside)",
+        "\ud83d\udfe2 Near 52W high: 7.2% from high"
+      ],
+      "details": {
+        "trend_score": 25.020833333333336,
+        "fundamental_score": 29.664702723577157,
+        "avg_vol_up": 4601625.0,
+        "avg_vol_down": 2861500.0,
+        "volume_score": 10,
+        "rs_slope": 0.318,
+        "rs_score": 10,
+        "stop_loss": 324.1079956054688,
+        "risk_reward_ratio": 3.0,
+        "risk_amount": 36.01,
+        "reward_amount": 108.04,
+        "reward_target": 468.16,
+        "rr_score": 9.0,
+        "entry_score": 4.23,
+        "vcp_bonus": 0,
+        "minervini_template": {
+          "passes_template": true,
+          "criteria_passed": 7,
+          "criteria_total": 8,
+          "template_score": 87,
+          "criteria_details": {
+            "price_above_150_200": true,
+            "sma_150_above_200": true,
+            "sma_200_rising": true,
+            "sma_50_above_150": false,
+            "price_above_50": true,
+            "price_30pct_above_52w_low": true,
+            "distance_from_52w_low_pct": 34.3,
+            "price_near_52w_high": true,
+            "distance_from_52w_high_pct": 7.2,
+            "confirmed_stage_2": true
+          }
+        }
+      },
+      "phase_info": {
+        "phase": 2,
+        "phase_name": "Uptrend/Breakout",
+        "confidence": 85,
+        "reasons": [
+          "Price (360.12) above 50 SMA (324.71)",
+          "50 SMA above 200 SMA (Golden Cross)",
+          "50 SMA rising (slope: 0.158%)",
+          "200 SMA also rising (slope: 0.005%)"
+        ],
+        "sma_50": 324.71,
+        "sma_150": 334.87,
+        "sma_200": 324.46,
+        "slope_50": 0.1581,
+        "slope_200": 0.0053,
+        "distance_from_50sma": 10.91,
+        "distance_from_200sma": 10.99,
+        "week_52_high": 388.25,
+        "week_52_low": 268.17,
+        "volatility_contraction": {
+          "is_contracting": false,
+          "contraction_quality": 23.96,
+          "current_volatility": 9.97,
+          "contraction_ratio": 0.76
+        }
+      },
+      "fundamental_snapshot": "\n============================================================\nFUNDAMENTAL SNAPSHOT - GE\n============================================================\n\u2713 Revenue: Growing well (YoY: +15.9%, QoQ: +5.8%)\n  QoQ Trend (last 4Q): +4.4% \u2192 -2.6% \u2192 +7.7% \u2192 +5.8%\n\u2022 EPS: Slight growth (YoY: +8.9%, QoQ: -2.7%)\n  QoQ Trend (last 4Q): +18.8% \u2192 -24.6% \u2192 +24.9% \u2192 -2.7%\n\u2717 Margins: CONTRACTING (28.4%, -2.8pp QoQ)\n\u2022 Inventory: Slight increase (+2.4% QoQ, ratio: 0.90)\n  Note: Detailed breakdown (raw/WIP/finished) not available via API\n\nOverall Assessment:\n\u26a0 Some concerns: margins contracting\n",
+      "risk_assessment": {
+        "status": "REJECT",
+        "reasons": [
+          "\u98ce\u9669\u56de\u62a5\u4e0d\u8db3\uff08R/R=2.07\uff0c\u4f4e\u4e8e2.5\uff09"
+        ],
+        "risk": {},
+        "sizing": {}
+      },
+      "risk_grade": "RX",
+      "risk_status": "REJECT",
+      "risk_reasons": [
+        "\u98ce\u9669\u56de\u62a5\u4e0d\u8db3\uff08R/R=2.07\uff0c\u4f4e\u4e8e2.5\uff09"
+      ],
+      "sizing_guidance": {},
+      "qualified": false,
+      "entry_price": 360.1199951171875
+    },
+    {
+      "ticker": "ABBV",
+      "is_buy": true,
+      "score": 87.0,
+      "phase": 2,
+      "minervini_template_score": 100,
+      "minervini_criteria_passed": 8,
+      "breakout_price": null,
+      "stop_loss": 283.84,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "reasons": [
+        "Weak Stage 2: 1.2% above 50 SMA",
+        "SMAs rising strongly (50:0.159, 200:0.129)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.0% QoQ (-9.7% \u2192 13.3% \u2192 2.4%)",
+        "\ud83d\udfe2 EPS: +2270% YoY (strong earnings)",
+        "Inventory neutral (3.5% QoQ)",
+        "Volume pattern neutral (ratio 1.00)",
+        "Neutral RS: 0.028",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($87.79 upside, $8.78 risk)",
+        "\ud83d\udfe2 At 52W high: 3.4% from high (pivot zone)"
+      ],
+      "details": {
+        "trend_score": 20.375,
+        "fundamental_score": 36.24694935523951,
+        "avg_vol_up": 5054540.0,
+        "avg_vol_down": 0,
+        "volume_score": 5.0,
+        "rs_slope": 0.028,
+        "rs_score": 5.47,
+        "stop_loss": 283.84139526367187,
+        "risk_reward_ratio": 10.0,
+        "risk_amount": 8.78,
+        "reward_amount": 87.79,
+        "reward_target": 380.41,
+        "rr_score": 15,
+        "entry_score": 4.94,
+        "vcp_bonus": 0,
+        "minervini_template": {
+          "passes_template": true,
+          "criteria_passed": 8,
+          "criteria_total": 8,
+          "template_score": 100,
+          "criteria_details": {
+            "price_above_150_200": true,
+            "sma_150_above_200": true,
+            "sma_200_rising": true,
+            "sma_50_above_150": true,
+            "price_above_50": true,
+            "price_30pct_above_52w_low": true,
+            "distance_from_52w_low_pct": 55.4,
+            "price_near_52w_high": true,
+            "distance_from_52w_high_pct": 3.4,
+            "confirmed_stage_2": true
+          }
+        }
+      },
+      "phase_info": {
+        "phase": 2,
+        "phase_name": "Uptrend/Breakout",
+        "confidence": 85,
+        "reasons": [
+          "Price (292.62) above 50 SMA (289.07)",
+          "50 SMA above 200 SMA (Golden Cross)",
+          "50 SMA rising (slope: 0.159%)",
+          "200 SMA also rising (slope: 0.129%)"
+        ],
+        "sma_50": 289.07,
+        "sma_150": 261.69,
+        "sma_200": 247.51,
+        "slope_50": 0.159,
+        "slope_200": 0.129,
+        "distance_from_50sma": 1.23,
+        "distance_from_200sma": 18.22,
+        "week_52_high": 302.98,
+        "week_52_low": 188.25,
+        "volatility_contraction": {
+          "is_contracting": true,
+          "contraction_quality": 34.07,
+          "current_volatility": 3.39,
+          "contraction_ratio": 0.66
+        }
+      },
+      "fundamental_snapshot": "\n============================================================\nFUNDAMENTAL SNAPSHOT - ABBV\n============================================================\n\u2713 Revenue: Growing well (YoY: +10.3%, QoQ: +2.4%)\n  QoQ Trend (last 4Q): +5.3% \u2192 -9.7% \u2192 +13.3% \u2192 +2.4%\n\u2713 EPS: STRONG growth (YoY: +2270.0%, QoQ: +16.7%)\n  QoQ Trend (last 4Q): +920.0% \u2192 -61.8% \u2192 +420.5% \u2192 +16.7%\n\u2022 Margins: Stable/slightly up (75.4%, +0.6pp QoQ)\n\u2022 Inventory: Slight increase (+3.5% QoQ, ratio: 0.30)\n  Note: Detailed breakdown (raw/WIP/finished) not available via API\n\nOverall Assessment:\n\u2713 Fundamentals SUPPORT technical breakout\n",
+      "risk_assessment": {
+        "status": "PASS",
+        "reasons": [
+          "ATR\u6b62\u635f\u8ddd\u79bb\uff1a1.53x ATR",
+          "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\uff1a3.00%",
+          "\u76ee\u6807RR\uff1a6.50:1",
+          "\u98ce\u9669\u7b49\u7ea7\uff08\u4ee5S&P 500\u6307\u6570\u98ce\u9669\u4f5c\u4e3a\u6807\u51c6\uff09\uff1aR4"
+        ],
+        "risk": {
+          "entry_price": 292.62,
+          "latest_price": 292.62,
+          "stop_loss": 283.84,
+          "stop_distance": 8.78,
+          "stop_distance_pct": 0.03,
+          "stop_distance_atr_multiple": 1.5253,
+          "atr": 5.7564,
+          "max_stop_pct": 0.08,
+          "median_20d_dollar_volume": 1487775774.86,
+          "swing_target_1_4m": 349.6637,
+          "risk_reward_ratio": 6.497,
+          "spy_risk_ratio": 1.2496,
+          "stock_atr_risk_pct": 0.0393,
+          "spy_atr_risk_pct": 0.0315,
+          "spy_risk_grade": "R4",
+          "risk_budget_per_trade_pct": 0.125,
+          "default_capital": 10000.0,
+          "risk_budget_dollars": 12.5,
+          "max_shares": 1,
+          "benchmark_regime": "TRANSITIONAL / Uncertain",
+          "status": "PASS"
+        },
+        "sizing": {
+          "risk_grade": "\u4ea4\u6613\u8bbe\u7f6e\u98ce\u9669\u7b49\u7ea7",
+          "risk_grade_basis": "\u57fa\u4e8e\u4e2a\u80a1\u4e0e S&P 500 \u6307\u6570\uff08SPY \u4ee3\u7406\uff09\u7684\u7b49\u5468\u671fATR\u767e\u5206\u6bd4\u5bf9\u6bd4\uff1b\u4ec5\u4e3a\u98ce\u9669\u8bc4\u5206\u6807\u51c6\uff0c\u4e0d\u6784\u6210\u5b98\u65b9\u8bc4\u7ea7\u3002",
+          "risk_basis_symbolic": "\u6bcf\u7b14\u6700\u5927\u53ef\u627f\u62c5\u98ce\u9669\u989d = C \u00d7 (0.12%)",
+          "max_shares_symbolic": "\u6bcf\u80a1\u98ce\u9669 = (Entry - Stop); \u6700\u5927\u53ef\u4e70\u80a1\u6570\u4e0a\u9650 = floor((C \u00d7 0.12%) / (Entry - Stop))",
+          "notional_cap_symbolic": "\u5355\u6807\u7684\u5efa\u4ed3\u540d\u4e49\u89c4\u6a21\u5efa\u8bae \u2264 min(10.00%, 10.00%)"
+        }
+      },
+      "risk_grade": "R4",
+      "risk_status": "PASS",
+      "risk_reasons": [
+        "ATR\u6b62\u635f\u8ddd\u79bb\uff1a1.53x ATR",
+        "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\uff1a3.00%",
+        "\u76ee\u6807RR\uff1a6.50:1",
+        "\u98ce\u9669\u7b49\u7ea7\uff08\u4ee5S&P 500\u6307\u6570\u98ce\u9669\u4f5c\u4e3a\u6807\u51c6\uff09\uff1aR4"
+      ],
+      "sizing_guidance": {
+        "risk_grade": "\u4ea4\u6613\u8bbe\u7f6e\u98ce\u9669\u7b49\u7ea7",
+        "risk_grade_basis": "\u57fa\u4e8e\u4e2a\u80a1\u4e0e S&P 500 \u6307\u6570\uff08SPY \u4ee3\u7406\uff09\u7684\u7b49\u5468\u671fATR\u767e\u5206\u6bd4\u5bf9\u6bd4\uff1b\u4ec5\u4e3a\u98ce\u9669\u8bc4\u5206\u6807\u51c6\uff0c\u4e0d\u6784\u6210\u5b98\u65b9\u8bc4\u7ea7\u3002",
+        "risk_basis_symbolic": "\u6bcf\u7b14\u6700\u5927\u53ef\u627f\u62c5\u98ce\u9669\u989d = C \u00d7 (0.12%)",
+        "max_shares_symbolic": "\u6bcf\u80a1\u98ce\u9669 = (Entry - Stop); \u6700\u5927\u53ef\u4e70\u80a1\u6570\u4e0a\u9650 = floor((C \u00d7 0.12%) / (Entry - Stop))",
+        "notional_cap_symbolic": "\u5355\u6807\u7684\u5efa\u4ed3\u540d\u4e49\u89c4\u6a21\u5efa\u8bae \u2264 min(10.00%, 10.00%)"
+      },
+      "qualified": true,
+      "entry_price": 292.6199951171875
+    },
+    {
+      "ticker": "SBUX",
+      "is_buy": true,
+      "score": 78.0,
+      "phase": 2,
+      "minervini_template_score": 100,
+      "minervini_criteria_passed": 8,
+      "breakout_price": null,
+      "stop_loss": 103.46,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "reasons": [
+        "Weak Stage 2: 1.6% above 50 SMA",
+        "SMAs rising strongly (50:0.232, 200:0.050)",
+        "\ud83d\udd34 Revenue: 3Q avg -2.7% QoQ (-3.9% \u2192 -2.2% \u2192 -1.9%)",
+        "\ud83d\udfe2 EPS: +392% YoY (strong earnings)",
+        "Inventory neutral (1.6% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.11)",
+        "\u26a0 Declining RS: -0.283 (underperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($32.00 upside, $3.20 risk)",
+        "\ud83d\udfe2 At 52W high: 4.9% from high (pivot zone)"
+      ],
+      "details": {
+        "trend_score": 17.491666666666667,
+        "fundamental_score": 34.22,
+        "avg_vol_up": 7263075.0,
+        "avg_vol_down": 6555100.0,
+        "volume_score": 6.080036917819713,
+        "rs_slope": -0.283,
+        "rs_score": 0.29,
+        "stop_loss": 103.46020355224609,
+        "risk_reward_ratio": 10.0,
+        "risk_amount": 3.2,
+        "reward_amount": 32.0,
+        "reward_target": 138.66,
+        "rr_score": 15,
+        "entry_score": 4.92,
+        "vcp_bonus": 0,
+        "minervini_template": {
+          "passes_template": true,
+          "criteria_passed": 8,
+          "criteria_total": 8,
+          "template_score": 100,
+          "criteria_details": {
+            "price_above_150_200": true,
+            "sma_150_above_200": true,
+            "sma_200_rising": true,
+            "sma_50_above_150": true,
+            "price_above_50": true,
+            "price_30pct_above_52w_low": true,
+            "distance_from_52w_low_pct": 31.6,
+            "price_near_52w_high": true,
+            "distance_from_52w_high_pct": 4.9,
+            "confirmed_stage_2": true
+          }
+        }
+      },
+      "phase_info": {
+        "phase": 2,
+        "phase_name": "Uptrend/Breakout",
+        "confidence": 85,
+        "reasons": [
+          "Price (106.66) above 50 SMA (105.01)",
+          "50 SMA above 200 SMA (Golden Cross)",
+          "50 SMA rising (slope: 0.232%)",
+          "200 SMA also rising (slope: 0.050%)"
+        ],
+        "sma_50": 105.01,
+        "sma_150": 102.0,
+        "sma_200": 100.83,
+        "slope_50": 0.2324,
+        "slope_200": 0.0503,
+        "distance_from_50sma": 1.57,
+        "distance_from_200sma": 5.78,
+        "week_52_high": 112.12,
+        "week_52_low": 81.06,
+        "volatility_contraction": {
+          "is_contracting": false,
+          "contraction_quality": 23.02,
+          "current_volatility": 2.95,
+          "contraction_ratio": 0.77
+        }
+      },
+      "fundamental_snapshot": "\n============================================================\nFUNDAMENTAL SNAPSHOT - SBUX\n============================================================\n\u2717 Revenue: DETERIORATING (YoY: -4.5%, QoQ: -1.9%)\n  QoQ Trend (last 4Q): +3.6% \u2192 -3.9% \u2192 -2.2% \u2192 -1.9%\n\u2713 EPS: STRONG growth (YoY: +391.7%, QoQ: -35.2%)\n  QoQ Trend (last 4Q): +116.7% \u2192 +73.1% \u2192 +102.2% \u2192 -35.2%\n\u2022 Margins: Flat (23.9%, -0.7pp QoQ)\n\u2022 Inventory: Slight increase (+1.6% QoQ, ratio: 0.24)\n  Note: Detailed breakdown (raw/WIP/finished) not available via API\n\nOverall Assessment:\n\u26a0 Some concerns: revenue declining\n\u2717 Fundamentals CONTRADICT technical breakout\n",
+      "risk_assessment": {
+        "status": "REJECT",
+        "reasons": [
+          "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\u4e0d\u8db3\uff081.38x ATR < 1.5x ATR\uff09"
+        ],
+        "risk": {},
+        "sizing": {}
+      },
+      "risk_grade": "RX",
+      "risk_status": "REJECT",
+      "risk_reasons": [
+        "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\u4e0d\u8db3\uff081.38x ATR < 1.5x ATR\uff09"
+      ],
+      "sizing_guidance": {},
+      "qualified": false,
+      "entry_price": 106.66000366210938
+    },
+    {
+      "ticker": "AAPL",
+      "is_buy": true,
+      "score": 75.1,
+      "phase": 2,
+      "minervini_template_score": 100,
+      "minervini_criteria_passed": 8,
+      "breakout_price": 345.58,
+      "stop_loss": 335.3,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "reasons": [
+        "Weak Stage 2: 0.0% above 50 SMA",
+        "SMAs rising moderately",
+        "\ud83d\udfe1 50 SMA Breakout (low volume)",
+        "\ud83d\udd34 Revenue: 3Q avg -6.5% QoQ (-22.7% \u2192 -1.6% \u2192 4.6%)",
+        "\ud83d\udfe1 EPS: +14% YoY",
+        "\u26a0 Inventory building rapidly (31.1% QoQ - demand concern)",
+        "\u2713 Volume heavier on up days (55.7M vs 32.5M, ratio 1.71)",
+        "\u26a0 Declining RS: -0.236 (underperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($103.70 upside, $10.37 risk)",
+        "\ud83d\udfe2 At 52W high: 4.2% from high (pivot zone)"
+      ],
+      "details": {
+        "breakout": {
+          "is_breakout": true,
+          "breakout_level": 345.58,
+          "breakout_type": "50 SMA Breakout",
+          "volume_confirmed": false,
+          "volume_ratio": 0.29
+        },
+        "trend_score": 27.715833333333332,
+        "fundamental_score": 16.283783783783782,
+        "avg_vol_up": 55664050.0,
+        "avg_vol_down": 32541400.0,
+        "volume_score": 10,
+        "rs_slope": -0.236,
+        "rs_score": 1.06,
+        "stop_loss": 335.2999130249023,
+        "risk_reward_ratio": 10.0,
+        "risk_amount": 10.37,
+        "reward_amount": 103.7,
+        "reward_target": 449.37,
+        "rr_score": 15,
+        "entry_score": 5.0,
+        "vcp_bonus": 0,
+        "minervini_template": {
+          "passes_template": true,
+          "criteria_passed": 8,
+          "criteria_total": 8,
+          "template_score": 100,
+          "criteria_details": {
+            "price_above_150_200": true,
+            "sma_150_above_200": true,
+            "sma_200_rising": true,
+            "sma_50_above_150": true,
+            "price_above_50": true,
+            "price_30pct_above_52w_low": true,
+            "distance_from_52w_low_pct": 42.5,
+            "price_near_52w_high": true,
+            "distance_from_52w_high_pct": 4.2,
+            "confirmed_stage_2": true
+          }
+        }
+      },
+      "phase_info": {
+        "phase": 2,
+        "phase_name": "Uptrend/Breakout",
+        "confidence": 85,
+        "reasons": [
+          "Price (345.67) above 50 SMA (345.58)",
+          "50 SMA above 200 SMA (Golden Cross)",
+          "50 SMA rising (slope: 0.032%)",
+          "200 SMA also rising (slope: 0.125%)"
+        ],
+        "sma_50": 345.58,
+        "sma_150": 326.3,
+        "sma_200": 311.94,
+        "slope_50": 0.0323,
+        "slope_200": 0.1247,
+        "distance_from_50sma": 0.02,
+        "distance_from_200sma": 10.81,
+        "week_52_high": 360.83,
+        "week_52_low": 242.57,
+        "volatility_contraction": {
+          "is_contracting": false,
+          "contraction_quality": 0,
+          "current_volatility": 9.28,
+          "contraction_ratio": 1.77
+        }
+      },
+      "fundamental_snapshot": "\n============================================================\nFUNDAMENTAL SNAPSHOT - AAPL\n============================================================\n\u2713 Revenue: Growing well (YoY: +11.7%, QoQ: +4.6%)\n  QoQ Trend (last 4Q): +40.3% \u2192 -22.7% \u2192 -1.6% \u2192 +4.6%\n\u2713 EPS: Growing (YoY: +13.5%, QoQ: +4.0%)\n  QoQ Trend (last 4Q): +53.5% \u2192 -29.2% \u2192 +0.5% \u2192 +4.0%\n\u2717 Margins: CONTRACTING (47.9%, -2.2pp QoQ)\n\u26a0 Inventory: BUILDING (+31.1% QoQ, ratio: 0.13)\n  \u2192 Potential demand weakness or production ramp\n  Note: Detailed breakdown (raw/WIP/finished) not available via API\n\nOverall Assessment:\n\u26a0 Some concerns: margins contracting, inventory building rapidly\n",
+      "risk_assessment": {
+        "status": "PASS",
+        "reasons": [
+          "ATR\u6b62\u635f\u8ddd\u79bb\uff1a1.61x ATR",
+          "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\uff1a3.00%",
+          "\u76ee\u6807RR\uff1a5.09:1",
+          "\u98ce\u9669\u7b49\u7ea7\uff08\u4ee5S&P 500\u6307\u6570\u98ce\u9669\u4f5c\u4e3a\u6807\u51c6\uff09\uff1aR4"
+        ],
+        "risk": {
+          "entry_price": 345.67,
+          "latest_price": 345.67,
+          "stop_loss": 335.3,
+          "stop_distance": 10.37,
+          "stop_distance_pct": 0.03,
+          "stop_distance_atr_multiple": 1.6106,
+          "atr": 6.4386,
+          "max_stop_pct": 0.08,
+          "median_20d_dollar_volume": 13235110031.4,
+          "swing_target_1_4m": 398.46,
+          "risk_reward_ratio": 5.0906,
+          "spy_risk_ratio": 1.1832,
+          "stock_atr_risk_pct": 0.0373,
+          "spy_atr_risk_pct": 0.0315,
+          "spy_risk_grade": "R4",
+          "risk_budget_per_trade_pct": 0.125,
+          "default_capital": 10000.0,
+          "risk_budget_dollars": 12.5,
+          "max_shares": 1,
+          "benchmark_regime": "TRANSITIONAL / Uncertain",
+          "status": "PASS"
+        },
+        "sizing": {
+          "risk_grade": "\u4ea4\u6613\u8bbe\u7f6e\u98ce\u9669\u7b49\u7ea7",
+          "risk_grade_basis": "\u57fa\u4e8e\u4e2a\u80a1\u4e0e S&P 500 \u6307\u6570\uff08SPY \u4ee3\u7406\uff09\u7684\u7b49\u5468\u671fATR\u767e\u5206\u6bd4\u5bf9\u6bd4\uff1b\u4ec5\u4e3a\u98ce\u9669\u8bc4\u5206\u6807\u51c6\uff0c\u4e0d\u6784\u6210\u5b98\u65b9\u8bc4\u7ea7\u3002",
+          "risk_basis_symbolic": "\u6bcf\u7b14\u6700\u5927\u53ef\u627f\u62c5\u98ce\u9669\u989d = C \u00d7 (0.12%)",
+          "max_shares_symbolic": "\u6bcf\u80a1\u98ce\u9669 = (Entry - Stop); \u6700\u5927\u53ef\u4e70\u80a1\u6570\u4e0a\u9650 = floor((C \u00d7 0.12%) / (Entry - Stop))",
+          "notional_cap_symbolic": "\u5355\u6807\u7684\u5efa\u4ed3\u540d\u4e49\u89c4\u6a21\u5efa\u8bae \u2264 min(10.00%, 10.00%)"
+        }
+      },
+      "risk_grade": "R4",
+      "risk_status": "PASS",
+      "risk_reasons": [
+        "ATR\u6b62\u635f\u8ddd\u79bb\uff1a1.61x ATR",
+        "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\uff1a3.00%",
+        "\u76ee\u6807RR\uff1a5.09:1",
+        "\u98ce\u9669\u7b49\u7ea7\uff08\u4ee5S&P 500\u6307\u6570\u98ce\u9669\u4f5c\u4e3a\u6807\u51c6\uff09\uff1aR4"
+      ],
+      "sizing_guidance": {
+        "risk_grade": "\u4ea4\u6613\u8bbe\u7f6e\u98ce\u9669\u7b49\u7ea7",
+        "risk_grade_basis": "\u57fa\u4e8e\u4e2a\u80a1\u4e0e S&P 500 \u6307\u6570\uff08SPY \u4ee3\u7406\uff09\u7684\u7b49\u5468\u671fATR\u767e\u5206\u6bd4\u5bf9\u6bd4\uff1b\u4ec5\u4e3a\u98ce\u9669\u8bc4\u5206\u6807\u51c6\uff0c\u4e0d\u6784\u6210\u5b98\u65b9\u8bc4\u7ea7\u3002",
+        "risk_basis_symbolic": "\u6bcf\u7b14\u6700\u5927\u53ef\u627f\u62c5\u98ce\u9669\u989d = C \u00d7 (0.12%)",
+        "max_shares_symbolic": "\u6bcf\u80a1\u98ce\u9669 = (Entry - Stop); \u6700\u5927\u53ef\u4e70\u80a1\u6570\u4e0a\u9650 = floor((C \u00d7 0.12%) / (Entry - Stop))",
+        "notional_cap_symbolic": "\u5355\u6807\u7684\u5efa\u4ed3\u540d\u4e49\u89c4\u6a21\u5efa\u8bae \u2264 min(10.00%, 10.00%)"
+      },
+      "qualified": true,
+      "entry_price": 345.6700134277344
+    },
+    {
+      "ticker": "AMZN",
+      "is_buy": true,
+      "score": 71.1,
+      "phase": 2,
+      "minervini_template_score": 100,
+      "minervini_criteria_passed": 8,
+      "breakout_price": null,
+      "stop_loss": 255.12,
+      "risk_reward_ratio": 4.31,
+      "entry_quality": "Good",
+      "reasons": [
+        "Good Stage 2: 6.4% above 50 SMA",
+        "SMAs rising moderately",
+        "\ud83d\udd34 Revenue: 3Q avg -1.3% QoQ (-14.9% \u2192 10.5% \u2192 0.7%)",
+        "\ud83d\udd34 EPS: -3% YoY",
+        "\u26a0 Inventory building rapidly (16.7% QoQ - demand concern)",
+        "Volume pattern neutral (ratio 1.00)",
+        "\u2713 Strong RS: 0.303 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.3:1 ($82.26 upside, $19.09 risk)",
+        "\ud83d\udfe2 At 52W high: 4.5% from high (pivot zone)"
+      ],
+      "details": {
+        "trend_score": 21.598333333333333,
+        "fundamental_score": 14.828076923076921,
+        "avg_vol_up": 41737240.0,
+        "avg_vol_down": 0,
+        "volume_score": 5.0,
+        "rs_slope": 0.303,
+        "rs_score": 10,
+        "stop_loss": 255.123,
+        "risk_reward_ratio": 4.31,
+        "risk_amount": 19.09,
+        "reward_amount": 82.26,
+        "reward_target": 356.47,
+        "rr_score": 15,
+        "entry_score": 4.68,
+        "vcp_bonus": 0,
+        "minervini_template": {
+          "passes_template": true,
+          "criteria_passed": 8,
+          "criteria_total": 8,
+          "template_score": 100,
+          "criteria_details": {
+            "price_above_150_200": true,
+            "sma_150_above_200": true,
+            "sma_200_rising": true,
+            "sma_50_above_150": true,
+            "price_above_50": true,
+            "price_30pct_above_52w_low": true,
+            "distance_from_52w_low_pct": 39.9,
+            "price_near_52w_high": true,
+            "distance_from_52w_high_pct": 4.5,
+            "confirmed_stage_2": true
+          }
+        }
+      },
+      "phase_info": {
+        "phase": 2,
+        "phase_name": "Uptrend/Breakout",
+        "confidence": 85,
+        "reasons": [
+          "Price (274.21) above 50 SMA (257.70)",
+          "50 SMA above 200 SMA (Golden Cross)",
+          "50 SMA rising (slope: 0.042%)",
+          "200 SMA also rising (slope: 0.098%)"
+        ],
+        "sma_50": 257.7,
+        "sma_150": 254.26,
+        "sma_200": 250.89,
+        "slope_50": 0.0422,
+        "slope_200": 0.0976,
+        "distance_from_50sma": 6.41,
+        "distance_from_200sma": 9.3,
+        "week_52_high": 287.2,
+        "week_52_low": 196.0,
+        "volatility_contraction": {
+          "is_contracting": false,
+          "contraction_quality": 4.17,
+          "current_volatility": 7.76,
+          "contraction_ratio": 0.96
+        }
+      },
+      "fundamental_snapshot": "\n============================================================\nFUNDAMENTAL SNAPSHOT - AMZN\n============================================================\n\u2713 Revenue: Growing well (YoY: +12.1%, QoQ: +0.7%)\n  QoQ Trend (last 4Q): +18.4% \u2192 -14.9% \u2192 +10.5% \u2192 +0.7%\n\u2717 EPS: DECLINING (YoY: -3.1%, QoQ: -67.1%)\n  QoQ Trend (last 4Q): +0.0% \u2192 +42.6% \u2192 +106.8% \u2192 -67.1%\n\u2717 Margins: CONTRACTING (53.2%, nanpp QoQ)\n\u26a0 Inventory: BUILDING (+16.7% QoQ, ratio: 0.21)\n  \u2192 Potential demand weakness or production ramp\n  Note: Detailed breakdown (raw/WIP/finished) not available via API\n\nOverall Assessment:\n\u26a0 Some concerns: EPS declining, inventory building rapidly\n\u2717 Fundamentals CONTRADICT technical breakout\n",
+      "risk_assessment": {
+        "status": "REJECT",
+        "reasons": [
+          "\u98ce\u9669\u56de\u62a5\u4e0d\u8db3\uff08R/R=2.47\uff0c\u4f4e\u4e8e2.5\uff09"
+        ],
+        "risk": {},
+        "sizing": {}
+      },
+      "risk_grade": "RX",
+      "risk_status": "REJECT",
+      "risk_reasons": [
+        "\u98ce\u9669\u56de\u62a5\u4e0d\u8db3\uff08R/R=2.47\uff0c\u4f4e\u4e8e2.5\uff09"
+      ],
+      "sizing_guidance": {},
+      "qualified": false,
+      "entry_price": 274.2099914550781
+    }
+  ],
+  "qualified_buys": [
+    {
+      "ticker": "ABBV",
+      "is_buy": true,
+      "score": 87.0,
+      "phase": 2,
+      "minervini_template_score": 100,
+      "minervini_criteria_passed": 8,
+      "breakout_price": null,
+      "stop_loss": 283.84,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "reasons": [
+        "Weak Stage 2: 1.2% above 50 SMA",
+        "SMAs rising strongly (50:0.159, 200:0.129)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.0% QoQ (-9.7% \u2192 13.3% \u2192 2.4%)",
+        "\ud83d\udfe2 EPS: +2270% YoY (strong earnings)",
+        "Inventory neutral (3.5% QoQ)",
+        "Volume pattern neutral (ratio 1.00)",
+        "Neutral RS: 0.028",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($87.79 upside, $8.78 risk)",
+        "\ud83d\udfe2 At 52W high: 3.4% from high (pivot zone)"
+      ],
+      "details": {
+        "trend_score": 20.375,
+        "fundamental_score": 36.24694935523951,
+        "avg_vol_up": 5054540.0,
+        "avg_vol_down": 0,
+        "volume_score": 5.0,
+        "rs_slope": 0.028,
+        "rs_score": 5.47,
+        "stop_loss": 283.84139526367187,
+        "risk_reward_ratio": 10.0,
+        "risk_amount": 8.78,
+        "reward_amount": 87.79,
+        "reward_target": 380.41,
+        "rr_score": 15,
+        "entry_score": 4.94,
+        "vcp_bonus": 0,
+        "minervini_template": {
+          "passes_template": true,
+          "criteria_passed": 8,
+          "criteria_total": 8,
+          "template_score": 100,
+          "criteria_details": {
+            "price_above_150_200": true,
+            "sma_150_above_200": true,
+            "sma_200_rising": true,
+            "sma_50_above_150": true,
+            "price_above_50": true,
+            "price_30pct_above_52w_low": true,
+            "distance_from_52w_low_pct": 55.4,
+            "price_near_52w_high": true,
+            "distance_from_52w_high_pct": 3.4,
+            "confirmed_stage_2": true
+          }
+        }
+      },
+      "phase_info": {
+        "phase": 2,
+        "phase_name": "Uptrend/Breakout",
+        "confidence": 85,
+        "reasons": [
+          "Price (292.62) above 50 SMA (289.07)",
+          "50 SMA above 200 SMA (Golden Cross)",
+          "50 SMA rising (slope: 0.159%)",
+          "200 SMA also rising (slope: 0.129%)"
+        ],
+        "sma_50": 289.07,
+        "sma_150": 261.69,
+        "sma_200": 247.51,
+        "slope_50": 0.159,
+        "slope_200": 0.129,
+        "distance_from_50sma": 1.23,
+        "distance_from_200sma": 18.22,
+        "week_52_high": 302.98,
+        "week_52_low": 188.25,
+        "volatility_contraction": {
+          "is_contracting": true,
+          "contraction_quality": 34.07,
+          "current_volatility": 3.39,
+          "contraction_ratio": 0.66
+        }
+      },
+      "fundamental_snapshot": "\n============================================================\nFUNDAMENTAL SNAPSHOT - ABBV\n============================================================\n\u2713 Revenue: Growing well (YoY: +10.3%, QoQ: +2.4%)\n  QoQ Trend (last 4Q): +5.3% \u2192 -9.7% \u2192 +13.3% \u2192 +2.4%\n\u2713 EPS: STRONG growth (YoY: +2270.0%, QoQ: +16.7%)\n  QoQ Trend (last 4Q): +920.0% \u2192 -61.8% \u2192 +420.5% \u2192 +16.7%\n\u2022 Margins: Stable/slightly up (75.4%, +0.6pp QoQ)\n\u2022 Inventory: Slight increase (+3.5% QoQ, ratio: 0.30)\n  Note: Detailed breakdown (raw/WIP/finished) not available via API\n\nOverall Assessment:\n\u2713 Fundamentals SUPPORT technical breakout\n",
+      "risk_assessment": {
+        "status": "PASS",
+        "reasons": [
+          "ATR\u6b62\u635f\u8ddd\u79bb\uff1a1.53x ATR",
+          "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\uff1a3.00%",
+          "\u76ee\u6807RR\uff1a6.50:1",
+          "\u98ce\u9669\u7b49\u7ea7\uff08\u4ee5S&P 500\u6307\u6570\u98ce\u9669\u4f5c\u4e3a\u6807\u51c6\uff09\uff1aR4"
+        ],
+        "risk": {
+          "entry_price": 292.62,
+          "latest_price": 292.62,
+          "stop_loss": 283.84,
+          "stop_distance": 8.78,
+          "stop_distance_pct": 0.03,
+          "stop_distance_atr_multiple": 1.5253,
+          "atr": 5.7564,
+          "max_stop_pct": 0.08,
+          "median_20d_dollar_volume": 1487775774.86,
+          "swing_target_1_4m": 349.6637,
+          "risk_reward_ratio": 6.497,
+          "spy_risk_ratio": 1.2496,
+          "stock_atr_risk_pct": 0.0393,
+          "spy_atr_risk_pct": 0.0315,
+          "spy_risk_grade": "R4",
+          "risk_budget_per_trade_pct": 0.125,
+          "default_capital": 10000.0,
+          "risk_budget_dollars": 12.5,
+          "max_shares": 1,
+          "benchmark_regime": "TRANSITIONAL / Uncertain",
+          "status": "PASS"
+        },
+        "sizing": {
+          "risk_grade": "\u4ea4\u6613\u8bbe\u7f6e\u98ce\u9669\u7b49\u7ea7",
+          "risk_grade_basis": "\u57fa\u4e8e\u4e2a\u80a1\u4e0e S&P 500 \u6307\u6570\uff08SPY \u4ee3\u7406\uff09\u7684\u7b49\u5468\u671fATR\u767e\u5206\u6bd4\u5bf9\u6bd4\uff1b\u4ec5\u4e3a\u98ce\u9669\u8bc4\u5206\u6807\u51c6\uff0c\u4e0d\u6784\u6210\u5b98\u65b9\u8bc4\u7ea7\u3002",
+          "risk_basis_symbolic": "\u6bcf\u7b14\u6700\u5927\u53ef\u627f\u62c5\u98ce\u9669\u989d = C \u00d7 (0.12%)",
+          "max_shares_symbolic": "\u6bcf\u80a1\u98ce\u9669 = (Entry - Stop); \u6700\u5927\u53ef\u4e70\u80a1\u6570\u4e0a\u9650 = floor((C \u00d7 0.12%) / (Entry - Stop))",
+          "notional_cap_symbolic": "\u5355\u6807\u7684\u5efa\u4ed3\u540d\u4e49\u89c4\u6a21\u5efa\u8bae \u2264 min(10.00%, 10.00%)"
+        }
+      },
+      "risk_grade": "R4",
+      "risk_status": "PASS",
+      "risk_reasons": [
+        "ATR\u6b62\u635f\u8ddd\u79bb\uff1a1.53x ATR",
+        "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\uff1a3.00%",
+        "\u76ee\u6807RR\uff1a6.50:1",
+        "\u98ce\u9669\u7b49\u7ea7\uff08\u4ee5S&P 500\u6307\u6570\u98ce\u9669\u4f5c\u4e3a\u6807\u51c6\uff09\uff1aR4"
+      ],
+      "sizing_guidance": {
+        "risk_grade": "\u4ea4\u6613\u8bbe\u7f6e\u98ce\u9669\u7b49\u7ea7",
+        "risk_grade_basis": "\u57fa\u4e8e\u4e2a\u80a1\u4e0e S&P 500 \u6307\u6570\uff08SPY \u4ee3\u7406\uff09\u7684\u7b49\u5468\u671fATR\u767e\u5206\u6bd4\u5bf9\u6bd4\uff1b\u4ec5\u4e3a\u98ce\u9669\u8bc4\u5206\u6807\u51c6\uff0c\u4e0d\u6784\u6210\u5b98\u65b9\u8bc4\u7ea7\u3002",
+        "risk_basis_symbolic": "\u6bcf\u7b14\u6700\u5927\u53ef\u627f\u62c5\u98ce\u9669\u989d = C \u00d7 (0.12%)",
+        "max_shares_symbolic": "\u6bcf\u80a1\u98ce\u9669 = (Entry - Stop); \u6700\u5927\u53ef\u4e70\u80a1\u6570\u4e0a\u9650 = floor((C \u00d7 0.12%) / (Entry - Stop))",
+        "notional_cap_symbolic": "\u5355\u6807\u7684\u5efa\u4ed3\u540d\u4e49\u89c4\u6a21\u5efa\u8bae \u2264 min(10.00%, 10.00%)"
+      },
+      "qualified": true,
+      "entry_price": 292.6199951171875
+    },
+    {
+      "ticker": "AAPL",
+      "is_buy": true,
+      "score": 75.1,
+      "phase": 2,
+      "minervini_template_score": 100,
+      "minervini_criteria_passed": 8,
+      "breakout_price": 345.58,
+      "stop_loss": 335.3,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "reasons": [
+        "Weak Stage 2: 0.0% above 50 SMA",
+        "SMAs rising moderately",
+        "\ud83d\udfe1 50 SMA Breakout (low volume)",
+        "\ud83d\udd34 Revenue: 3Q avg -6.5% QoQ (-22.7% \u2192 -1.6% \u2192 4.6%)",
+        "\ud83d\udfe1 EPS: +14% YoY",
+        "\u26a0 Inventory building rapidly (31.1% QoQ - demand concern)",
+        "\u2713 Volume heavier on up days (55.7M vs 32.5M, ratio 1.71)",
+        "\u26a0 Declining RS: -0.236 (underperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($103.70 upside, $10.37 risk)",
+        "\ud83d\udfe2 At 52W high: 4.2% from high (pivot zone)"
+      ],
+      "details": {
+        "breakout": {
+          "is_breakout": true,
+          "breakout_level": 345.58,
+          "breakout_type": "50 SMA Breakout",
+          "volume_confirmed": false,
+          "volume_ratio": 0.29
+        },
+        "trend_score": 27.715833333333332,
+        "fundamental_score": 16.283783783783782,
+        "avg_vol_up": 55664050.0,
+        "avg_vol_down": 32541400.0,
+        "volume_score": 10,
+        "rs_slope": -0.236,
+        "rs_score": 1.06,
+        "stop_loss": 335.2999130249023,
+        "risk_reward_ratio": 10.0,
+        "risk_amount": 10.37,
+        "reward_amount": 103.7,
+        "reward_target": 449.37,
+        "rr_score": 15,
+        "entry_score": 5.0,
+        "vcp_bonus": 0,
+        "minervini_template": {
+          "passes_template": true,
+          "criteria_passed": 8,
+          "criteria_total": 8,
+          "template_score": 100,
+          "criteria_details": {
+            "price_above_150_200": true,
+            "sma_150_above_200": true,
+            "sma_200_rising": true,
+            "sma_50_above_150": true,
+            "price_above_50": true,
+            "price_30pct_above_52w_low": true,
+            "distance_from_52w_low_pct": 42.5,
+            "price_near_52w_high": true,
+            "distance_from_52w_high_pct": 4.2,
+            "confirmed_stage_2": true
+          }
+        }
+      },
+      "phase_info": {
+        "phase": 2,
+        "phase_name": "Uptrend/Breakout",
+        "confidence": 85,
+        "reasons": [
+          "Price (345.67) above 50 SMA (345.58)",
+          "50 SMA above 200 SMA (Golden Cross)",
+          "50 SMA rising (slope: 0.032%)",
+          "200 SMA also rising (slope: 0.125%)"
+        ],
+        "sma_50": 345.58,
+        "sma_150": 326.3,
+        "sma_200": 311.94,
+        "slope_50": 0.0323,
+        "slope_200": 0.1247,
+        "distance_from_50sma": 0.02,
+        "distance_from_200sma": 10.81,
+        "week_52_high": 360.83,
+        "week_52_low": 242.57,
+        "volatility_contraction": {
+          "is_contracting": false,
+          "contraction_quality": 0,
+          "current_volatility": 9.28,
+          "contraction_ratio": 1.77
+        }
+      },
+      "fundamental_snapshot": "\n============================================================\nFUNDAMENTAL SNAPSHOT - AAPL\n============================================================\n\u2713 Revenue: Growing well (YoY: +11.7%, QoQ: +4.6%)\n  QoQ Trend (last 4Q): +40.3% \u2192 -22.7% \u2192 -1.6% \u2192 +4.6%\n\u2713 EPS: Growing (YoY: +13.5%, QoQ: +4.0%)\n  QoQ Trend (last 4Q): +53.5% \u2192 -29.2% \u2192 +0.5% \u2192 +4.0%\n\u2717 Margins: CONTRACTING (47.9%, -2.2pp QoQ)\n\u26a0 Inventory: BUILDING (+31.1% QoQ, ratio: 0.13)\n  \u2192 Potential demand weakness or production ramp\n  Note: Detailed breakdown (raw/WIP/finished) not available via API\n\nOverall Assessment:\n\u26a0 Some concerns: margins contracting, inventory building rapidly\n",
+      "risk_assessment": {
+        "status": "PASS",
+        "reasons": [
+          "ATR\u6b62\u635f\u8ddd\u79bb\uff1a1.61x ATR",
+          "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\uff1a3.00%",
+          "\u76ee\u6807RR\uff1a5.09:1",
+          "\u98ce\u9669\u7b49\u7ea7\uff08\u4ee5S&P 500\u6307\u6570\u98ce\u9669\u4f5c\u4e3a\u6807\u51c6\uff09\uff1aR4"
+        ],
+        "risk": {
+          "entry_price": 345.67,
+          "latest_price": 345.67,
+          "stop_loss": 335.3,
+          "stop_distance": 10.37,
+          "stop_distance_pct": 0.03,
+          "stop_distance_atr_multiple": 1.6106,
+          "atr": 6.4386,
+          "max_stop_pct": 0.08,
+          "median_20d_dollar_volume": 13235110031.4,
+          "swing_target_1_4m": 398.46,
+          "risk_reward_ratio": 5.0906,
+          "spy_risk_ratio": 1.1832,
+          "stock_atr_risk_pct": 0.0373,
+          "spy_atr_risk_pct": 0.0315,
+          "spy_risk_grade": "R4",
+          "risk_budget_per_trade_pct": 0.125,
+          "default_capital": 10000.0,
+          "risk_budget_dollars": 12.5,
+          "max_shares": 1,
+          "benchmark_regime": "TRANSITIONAL / Uncertain",
+          "status": "PASS"
+        },
+        "sizing": {
+          "risk_grade": "\u4ea4\u6613\u8bbe\u7f6e\u98ce\u9669\u7b49\u7ea7",
+          "risk_grade_basis": "\u57fa\u4e8e\u4e2a\u80a1\u4e0e S&P 500 \u6307\u6570\uff08SPY \u4ee3\u7406\uff09\u7684\u7b49\u5468\u671fATR\u767e\u5206\u6bd4\u5bf9\u6bd4\uff1b\u4ec5\u4e3a\u98ce\u9669\u8bc4\u5206\u6807\u51c6\uff0c\u4e0d\u6784\u6210\u5b98\u65b9\u8bc4\u7ea7\u3002",
+          "risk_basis_symbolic": "\u6bcf\u7b14\u6700\u5927\u53ef\u627f\u62c5\u98ce\u9669\u989d = C \u00d7 (0.12%)",
+          "max_shares_symbolic": "\u6bcf\u80a1\u98ce\u9669 = (Entry - Stop); \u6700\u5927\u53ef\u4e70\u80a1\u6570\u4e0a\u9650 = floor((C \u00d7 0.12%) / (Entry - Stop))",
+          "notional_cap_symbolic": "\u5355\u6807\u7684\u5efa\u4ed3\u540d\u4e49\u89c4\u6a21\u5efa\u8bae \u2264 min(10.00%, 10.00%)"
+        }
+      },
+      "risk_grade": "R4",
+      "risk_status": "PASS",
+      "risk_reasons": [
+        "ATR\u6b62\u635f\u8ddd\u79bb\uff1a1.61x ATR",
+        "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\uff1a3.00%",
+        "\u76ee\u6807RR\uff1a5.09:1",
+        "\u98ce\u9669\u7b49\u7ea7\uff08\u4ee5S&P 500\u6307\u6570\u98ce\u9669\u4f5c\u4e3a\u6807\u51c6\uff09\uff1aR4"
+      ],
+      "sizing_guidance": {
+        "risk_grade": "\u4ea4\u6613\u8bbe\u7f6e\u98ce\u9669\u7b49\u7ea7",
+        "risk_grade_basis": "\u57fa\u4e8e\u4e2a\u80a1\u4e0e S&P 500 \u6307\u6570\uff08SPY \u4ee3\u7406\uff09\u7684\u7b49\u5468\u671fATR\u767e\u5206\u6bd4\u5bf9\u6bd4\uff1b\u4ec5\u4e3a\u98ce\u9669\u8bc4\u5206\u6807\u51c6\uff0c\u4e0d\u6784\u6210\u5b98\u65b9\u8bc4\u7ea7\u3002",
+        "risk_basis_symbolic": "\u6bcf\u7b14\u6700\u5927\u53ef\u627f\u62c5\u98ce\u9669\u989d = C \u00d7 (0.12%)",
+        "max_shares_symbolic": "\u6bcf\u80a1\u98ce\u9669 = (Entry - Stop); \u6700\u5927\u53ef\u4e70\u80a1\u6570\u4e0a\u9650 = floor((C \u00d7 0.12%) / (Entry - Stop))",
+        "notional_cap_symbolic": "\u5355\u6807\u7684\u5efa\u4ed3\u540d\u4e49\u89c4\u6a21\u5efa\u8bae \u2264 min(10.00%, 10.00%)"
+      },
+      "qualified": true,
+      "entry_price": 345.6700134277344
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "ticker": "AMZN",
+      "score": 71.1,
+      "status": "REJECT",
+      "reject_reasons": [
+        "\u98ce\u9669\u56de\u62a5\u4e0d\u8db3\uff08R/R=2.47\uff0c\u4f4e\u4e8e2.5\uff09"
+      ]
+    },
+    {
+      "ticker": "SBUX",
+      "score": 78.0,
+      "status": "REJECT",
+      "reject_reasons": [
+        "\u5165\u573a\u5230ATR\u6b62\u635f\u8ddd\u79bb\u4e0d\u8db3\uff081.38x ATR < 1.5x ATR\uff09"
+      ]
+    },
+    {
+      "ticker": "GE",
+      "score": 87.9,
+      "status": "REJECT",
+      "reject_reasons": [
+        "\u98ce\u9669\u56de\u62a5\u4e0d\u8db3\uff08R/R=2.07\uff0c\u4f4e\u4e8e2.5\uff09"
+      ]
+    },
+    {
+      "ticker": "UPS",
+      "score": 65.4,
+      "status": "REJECT",
+      "reject_reasons": [
+        "\u4e70\u5165\u8bc4\u5206\u672a\u8fbe\u9608\u503c\uff08\u9700\u8981 > 70.0\uff09"
+      ]
+    }
+  ],
   "sells": [
     {
       "ticker": "NKE",
       "is_sell": true,
-      "score": 100,
-      "severity": "critical",
+      "score": 75,
+      "severity": "high",
       "phase": 4,
-      "breakdown_level": 36.11,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 12.1%",
-        "50 SMA declining (slope: -0.0175)",
-        "High volume breakdown: 3.0x",
-        "Weak RS rollover: -0.22",
-        "Failed breakout - closed back inside base"
-      ],
-      "details": {
-        "breakdown_level": 36.11,
-        "breakdown_score": 55,
-        "volume_ratio": 2.99,
-        "volume_score": 30,
-        "rs_slope": -0.219,
-        "rs_score": 5
-      }
-    },
-    {
-      "ticker": "BA",
-      "is_sell": true,
-      "score": 100,
-      "severity": "critical",
-      "phase": 4,
-      "breakdown_level": 171.58,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 8.9%",
-        "50 SMA declining (slope: -0.3473)",
-        "High volume breakdown: 1.7x",
-        "Weak RS rollover: -0.76",
-        "Failed breakout - closed back inside base"
-      ],
-      "details": {
-        "breakdown_level": 171.58,
-        "breakdown_score": 55,
-        "volume_ratio": 1.75,
-        "volume_score": 30,
-        "rs_slope": -0.758,
-        "rs_score": 5
-      }
-    },
-    {
-      "ticker": "GOOGL",
-      "is_sell": true,
-      "score": 95,
-      "severity": "critical",
-      "phase": 4,
-      "breakdown_level": 297.3,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Below 50 SMA by 5.0%",
-        "50 SMA declining (slope: -0.4087)",
-        "High volume breakdown: 1.5x",
-        "Weak RS rollover: -0.35",
-        "Failed breakout - closed back inside base"
-      ],
-      "details": {
-        "breakdown_level": 297.3,
-        "breakdown_score": 50,
-        "volume_ratio": 1.51,
-        "volume_score": 30,
-        "rs_slope": -0.347,
-        "rs_score": 5
-      }
-    },
-    {
-      "ticker": "MS",
-      "is_sell": true,
-      "score": 90,
-      "severity": "critical",
-      "phase": 4,
-      "breakdown_level": 177.88,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 5.4%",
-        "50 SMA declining (slope: -0.2936)",
-        "High volume breakdown: 1.8x",
-        "Weak RS rollover: -0.16"
-      ],
-      "details": {
-        "breakdown_level": 177.88,
-        "breakdown_score": 55,
-        "volume_ratio": 1.82,
-        "volume_score": 30,
-        "rs_slope": -0.161,
-        "rs_score": 5
-      }
-    },
-    {
-      "ticker": "CAT",
-      "is_sell": true,
-      "score": 90,
-      "severity": "critical",
-      "phase": 4,
-      "breakdown_level": 617.03,
+      "breakdown_level": 35.95,
       "reasons": [
         "In Phase 4 (Downtrend)",
         "Broke below 50 SMA by 7.4%",
-        "50 SMA declining (slope: -0.7585)",
-        "High volume breakdown: 1.8x",
-        "Weak RS rollover: -0.20"
+        "50 SMA declining (slope: -0.0383)",
+        "Low volume breakdown: 0.3x",
+        "Weak RS rollover: -0.66",
+        "Failed breakout - closed back inside base"
       ],
       "details": {
-        "breakdown_level": 617.03,
+        "breakdown_level": 35.95,
         "breakdown_score": 55,
-        "volume_ratio": 1.75,
-        "volume_score": 30,
-        "rs_slope": -0.196,
+        "volume_ratio": 0.33,
+        "volume_score": 5,
+        "rs_slope": -0.658,
         "rs_score": 5
       }
     },
     {
       "ticker": "BAC",
       "is_sell": true,
-      "score": 85,
-      "severity": "critical",
+      "score": 70,
+      "severity": "high",
       "phase": 4,
-      "breakdown_level": 48.97,
+      "breakdown_level": 48.47,
       "reasons": [
         "In Phase 4 (Downtrend)",
-        "Below 50 SMA by 4.9%",
-        "50 SMA declining (slope: -0.3477)",
-        "High volume breakdown: 1.9x",
-        "Weak RS rollover: -0.15"
+        "Below 50 SMA by 2.1%",
+        "50 SMA declining (slope: -0.3320)",
+        "Low volume breakdown: 0.3x",
+        "Weak RS rollover: -0.07",
+        "Failed breakout - closed back inside base"
       ],
       "details": {
-        "breakdown_level": 48.97,
+        "breakdown_level": 48.47,
         "breakdown_score": 50,
-        "volume_ratio": 1.89,
-        "volume_score": 30,
-        "rs_slope": -0.15,
+        "volume_ratio": 0.3,
+        "volume_score": 5,
+        "rs_slope": -0.073,
         "rs_score": 5
       }
     },
     {
-      "ticker": "GS",
+      "ticker": "BA",
       "is_sell": true,
-      "score": 85,
-      "severity": "critical",
+      "score": 70,
+      "severity": "high",
       "phase": 4,
-      "breakdown_level": 857.17,
+      "breakdown_level": 169.48,
       "reasons": [
         "In Phase 4 (Downtrend)",
-        "Below 50 SMA by 4.0%",
-        "50 SMA declining (slope: -0.2479)",
-        "High volume breakdown: 1.6x",
-        "Weak RS rollover: -0.04"
+        "Below 50 SMA by 4.3%",
+        "50 SMA declining (slope: -0.3560)",
+        "Low volume breakdown: 0.4x",
+        "Weak RS rollover: -0.44",
+        "Failed breakout - closed back inside base"
       ],
       "details": {
-        "breakdown_level": 857.17,
+        "breakdown_level": 169.48,
         "breakdown_score": 50,
-        "volume_ratio": 1.57,
-        "volume_score": 30,
-        "rs_slope": -0.037,
+        "volume_ratio": 0.37,
+        "volume_score": 5,
+        "rs_slope": -0.437,
         "rs_score": 5
-      }
-    },
-    {
-      "ticker": "NFLX",
-      "is_sell": true,
-      "score": 80,
-      "severity": "critical",
-      "phase": 4,
-      "breakdown_level": 62.9,
-      "reasons": [
-        "In Phase 4 (Downtrend)",
-        "Below 50 SMA by 2.2%",
-        "50 SMA declining (slope: -0.3466)",
-        "High volume breakdown: 2.2x",
-        "RS still positive: 0.35"
-      ],
-      "details": {
-        "breakdown_level": 62.9,
-        "breakdown_score": 50,
-        "volume_ratio": 2.15,
-        "volume_score": 30,
-        "rs_slope": 0.352,
-        "rs_score": 0
       }
     },
     {
       "ticker": "NVDA",
       "is_sell": true,
-      "score": 70,
-      "severity": "high",
+      "score": 60,
+      "severity": "medium",
       "phase": 4,
-      "breakdown_level": 173.92,
+      "breakdown_level": 167.02,
       "reasons": [
         "In Phase 4 (Downtrend)",
-        "Broke below 50 SMA by 18.8%",
-        "50 SMA declining (slope: -0.9199)",
-        "Moderate volume: 1.1x",
-        "Weak RS rollover: -0.99"
+        "Broke below 50 SMA by 15.1%",
+        "50 SMA declining (slope: -1.0406)",
+        "Low volume breakdown: 0.4x",
+        "RS still positive: 0.37"
       ],
       "details": {
-        "breakdown_level": 173.92,
+        "breakdown_level": 167.02,
         "breakdown_score": 55,
-        "volume_ratio": 1.14,
-        "volume_score": 10,
-        "rs_slope": -0.986,
+        "volume_ratio": 0.42,
+        "volume_score": 5,
+        "rs_slope": 0.37,
+        "rs_score": 0
+      }
+    },
+    {
+      "ticker": "GS",
+      "is_sell": true,
+      "score": 60,
+      "severity": "medium",
+      "phase": 4,
+      "breakdown_level": 851.73,
+      "reasons": [
+        "In Phase 4 (Downtrend)",
+        "Below 50 SMA by 3.8%",
+        "50 SMA declining (slope: -0.2203)",
+        "Low volume breakdown: 0.2x",
+        "Weak RS rollover: -0.06"
+      ],
+      "details": {
+        "breakdown_level": 851.73,
+        "breakdown_score": 50,
+        "volume_ratio": 0.23,
+        "volume_score": 5,
+        "rs_slope": -0.057,
+        "rs_score": 5
+      }
+    },
+    {
+      "ticker": "MS",
+      "is_sell": true,
+      "score": 60,
+      "severity": "medium",
+      "phase": 4,
+      "breakdown_level": 176.45,
+      "reasons": [
+        "In Phase 4 (Downtrend)",
+        "Below 50 SMA by 4.4%",
+        "50 SMA declining (slope: -0.2720)",
+        "Low volume breakdown: 0.2x",
+        "Weak RS rollover: -0.14"
+      ],
+      "details": {
+        "breakdown_level": 176.45,
+        "breakdown_score": 50,
+        "volume_ratio": 0.22,
+        "volume_score": 5,
+        "rs_slope": -0.144,
         "rs_score": 5
       }
     }
@@ -280,9 +1130,7 @@
     "yahoo_fallback": 27,
     "unavailable": 0
   },
-  "completeness_errors": [
-    "\u5f53\u524d\u5e02\u573a\u73af\u5883\u4e0d\u652f\u6301\u65b0\u4e70\u5165\uff08\u5e02\u573a\u6761\u4ef6\u4e0d\u8db3\uff09"
-  ],
+  "completeness_errors": [],
   "all_analyses": {
     "AAPL": {
       "has_data": true,
@@ -397,9 +1245,9 @@
     "schema_version": "1.0",
     "policy_version": "2026-09-shadow-v1",
     "mode": "shadow",
-    "generated_at_utc": "2026-12-19T00:58:21.351051Z",
-    "as_of_session": "2026-12-18",
-    "valid_until_utc": "2026-12-20T12:58:21.351051Z",
+    "generated_at_utc": "2026-12-26T01:56:16.377276Z",
+    "as_of_session": "2026-12-24",
+    "valid_until_utc": "2026-12-27T13:56:16.377276Z",
     "policy": {
       "enabled": true,
       "mode": "shadow",
@@ -428,10 +1276,10 @@
         "source_url": "https://www.federalreserve.gov/json/calendar.json",
         "source_format": "JSON",
         "primary_error_code": null,
-        "fetched_at_utc": "2026-12-19T00:58:21.351051Z",
+        "fetched_at_utc": "2026-12-26T01:56:16.377276Z",
         "source_updated_at": null,
         "etag": null,
-        "content_sha256": "93e63e5a0573bf944a498443ec13133636b7b4ec6a1b1702cd7630b63290e51d",
+        "content_sha256": "7df73b92f6d38399ccc266b39b5270a6f3b87a64056b8c2da2794a50c3b0532c",
         "coverage_start": "2017-02-01",
         "coverage_end": "2026-12-09",
         "coverage_verified": true,
@@ -443,7 +1291,7 @@
         "source_url": "https://www.bls.gov/schedule/news_release/bls.ics",
         "source_format": null,
         "primary_error_code": "HTTP_ERROR",
-        "fetched_at_utc": "2026-12-19T00:58:21.351051Z",
+        "fetched_at_utc": "2026-12-26T01:56:16.377276Z",
         "source_updated_at": null,
         "etag": null,
         "content_sha256": null,
@@ -461,7 +1309,7 @@
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
         "source_format": "ICS",
         "primary_error_code": null,
-        "fetched_at_utc": "2026-12-19T00:58:21.351051Z",
+        "fetched_at_utc": "2026-12-26T01:56:16.377276Z",
         "source_updated_at": null,
         "etag": null,
         "content_sha256": "532fef4dbe7fd1cf1d63b3597ed51f6e4f68186c34e62a9ace88e94849e32950",
@@ -473,22 +1321,6 @@
       }
     ],
     "events": [
-      {
-        "event_id": "bea:715d281b-925d-40f9-8400-6a9096a861ec",
-        "family": "PCE",
-        "name": "Personal Income and Outlays, November 2026",
-        "symbol": null,
-        "event_at_utc": "2026-12-23T13:30:00Z",
-        "event_date_local": "2026-12-23",
-        "source_timezone": "America/New_York",
-        "time_precision": "EXACT",
-        "timing": "EXACT",
-        "confirmation_status": "SCHEDULED",
-        "source_id": "bea",
-        "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 3,
-        "effective_session": "2026-12-23"
-      },
       {
         "event_id": "bea:e3a6de0c-0553-47aa-a115-727090032aea",
         "family": "PCE",
@@ -502,7 +1334,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 26,
+        "sessions_until": 22,
         "effective_session": "2027-01-28"
       },
       {
@@ -518,7 +1350,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 45,
+        "sessions_until": 41,
         "effective_session": "2027-02-25"
       },
       {
@@ -534,7 +1366,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 68,
+        "sessions_until": 64,
         "effective_session": "2027-03-31"
       },
       {
@@ -550,7 +1382,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 89,
+        "sessions_until": 85,
         "effective_session": "2027-04-29"
       },
       {
@@ -566,7 +1398,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 109,
+        "sessions_until": 105,
         "effective_session": "2027-05-27"
       },
       {
@@ -582,7 +1414,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 128,
+        "sessions_until": 124,
         "effective_session": "2027-06-25"
       },
       {
@@ -598,7 +1430,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 151,
+        "sessions_until": 147,
         "effective_session": "2027-07-29"
       },
       {
@@ -614,7 +1446,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 170,
+        "sessions_until": 166,
         "effective_session": "2027-08-25"
       },
       {
@@ -630,7 +1462,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 195,
+        "sessions_until": 191,
         "effective_session": "2027-09-30"
       },
       {
@@ -646,7 +1478,7 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 215,
+        "sessions_until": 211,
         "effective_session": "2027-10-28"
       },
       {
@@ -662,8 +1494,24 @@
         "confirmation_status": "SCHEDULED",
         "source_id": "bea",
         "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-        "sessions_until": 234,
+        "sessions_until": 230,
         "effective_session": "2027-11-24"
+      },
+      {
+        "event_id": "bea:6c4e2eb6-96ac-464c-b525-f74503f2d66d",
+        "family": "PCE",
+        "name": "Personal Income and Outlays, November 2027",
+        "symbol": null,
+        "event_at_utc": "2027-12-22T13:30:00Z",
+        "event_date_local": "2027-12-22",
+        "source_timezone": "America/New_York",
+        "time_precision": "EXACT",
+        "timing": "EXACT",
+        "confirmation_status": "SCHEDULED",
+        "source_id": "bea",
+        "source_url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+        "sessions_until": 249,
+        "effective_session": "2027-12-22"
       }
     ],
     "market_decision": {
@@ -684,6 +1532,27 @@
       ],
       "enforced": false
     },
-    "ticker_decisions": {}
+    "ticker_decisions": {
+      "AAPL": {
+        "status": "DATA_INCOMPLETE",
+        "reason_codes": [
+          "REQUIRED_FEED_INCOMPLETE",
+          "REQUIRED_FAMILY_MISSING"
+        ],
+        "event_ids": [],
+        "earnings_status": "NOT_CONFIGURED",
+        "enforced": false
+      },
+      "ABBV": {
+        "status": "DATA_INCOMPLETE",
+        "reason_codes": [
+          "REQUIRED_FEED_INCOMPLETE",
+          "REQUIRED_FAMILY_MISSING"
+        ],
+        "event_ids": [],
+        "earnings_status": "NOT_CONFIGURED",
+        "enforced": false
+      }
+    }
   }
 }
